@@ -8,7 +8,14 @@ class Pages extends Controller {
     }
 
     public function index() {
+        // Data for the homepage
+        $data = [
+            'title' => 'Book Your Sport Ground',
+            'description' => 'Your All-in-One Solution for Finding and Booking Indoor & Outdoor Stadiums, Rent Sport Equipments, Attend Practise Sessions, Book Individual Coaching Sessions & Publish Your Advertisements'
+        ];
 
+        // Load the homepage view
+        $this->view('v_home', $data);
     }
 
     public function about(){
